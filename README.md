@@ -4,11 +4,11 @@ Chuvas Ácidas, fenômeno atmosférico causado pela emissão de óxidos de enxof
 
 > **Curso:** Técnico em Química  
 > **Professor:** Mizael Souto Gomes  
-> **Turma / Sala:** 106  
+> **Turma / Sala:** [Número da Sala]  
 > **Integrantes:**  
-> - Diogo Luiz Barbosa
+> - Diogo [Sobrenome]  
 > - Davi [Sobrenome]  
-> - Nicolas [Sobrenome]
+> - Nicolas [Sobrenome]  
 
 ---
 
@@ -83,6 +83,17 @@ O projeto integra conhecimentos de **química inorgânica** (reações de óxido
 
 ## 📚 Referências
 
+### Livros
+- BAIRD, C.; CANN, M. *Química Ambiental*. 5. ed. Porto Alegre: Bookman, 2019.
+- ATKINS, P.; JONES, L. *Princípios de Química*. 7. ed. Porto Alegre: Bookman, 2018.
+
+### Sites Institucionais
+- BRASIL. Ministério do Meio Ambiente e Mudança do Clima. *Chuvas Ácidas*. Disponível em: https://www.gov.br/mma/pt-br/assuntos/qualidade-ambiental/ar-e-atmosfera. Acesso em: 2025.
+- US EPA. *What is Acid Rain?* United States Environmental Protection Agency. Disponível em: https://www.epa.gov/acidrain. Acesso em: 2025.
+
+### Dados Estatísticos e Ambientais
+- IBGE. *Indicadores de Desenvolvimento Sustentável*. Rio de Janeiro: IBGE, 2023.
+- OMS. *Air Quality Guidelines*. Genebra: Organização Mundial da Saúde, 2021.
 - BAIRD, C.; CANN, M. *Química Ambiental*. 4. ed. Porto Alegre: Bookman, 2011.  
 - BRASIL. Ministério do Meio Ambiente. *Chuvas Ácidas*. Disponível em: https://antigo.mma.gov.br.  
 - US EPA. *What is Acid Rain?* United States Environmental Protection Agency, 2023.  
