@@ -29,9 +29,9 @@ Chuvas Ácidas: uma abordagem química, ambiental e tecnológica.
 
 ---
 
-## 📖 Sobre o Projeto
+## 📌 Sobre o Projeto
 
-### Contextualização Química
+Este projeto aborda a aplicação prática da **Química Ambiental** no estudo das chuvas ácidas, explorando a integração entre **química inorgânica, análise instrumental e tecnologia da informação** para a criação de um hotsite educacional interativo.
 
 A chuva ácida é um fenômeno atmosférico resultante da presença de óxidos ácidos na atmosfera, principalmente o **dióxido de enxofre (SO₂)** e os **óxidos de nitrogênio (NOₓ)**. Esses gases, emitidos por indústrias, veículos e termelétricas, reagem com o vapor d'água presente no ar e formam ácidos fortes:
 
@@ -40,19 +40,51 @@ A chuva ácida é um fenômeno atmosférico resultante da presença de óxidos �
 
 Esses ácidos dissolvem-se nas gotículas de chuva, diminuindo o pH da precipitação para valores abaixo de 5,6 – condição que caracteriza a chuva ácida.
 
-### Objetivos do Site
+---
 
-O hotsite foi desenvolvido como ferramenta educacional para:
+## 🎯 Objetivos do Site
 
 - Explicar o mecanismo químico da formação da chuva ácida.
 - Demonstrar os impactos ambientais, patrimoniais e à saúde humana.
 - Apresentar dados geográficos das áreas mais afetadas.
 - Conscientizar sobre medidas de mitigação e prevenção.
 - Utilizar recursos interativos (quiz, infográfico animado, mapa, escala de pH) para facilitar o aprendizado de conceitos químicos.
+- Desenvolver competências de comunicação científica e programação web aplicada à química.
 
-### Relevância para o Curso Técnico em Química
+---
+
+## 🌍 Principais Impactos Abordados
+
+| Impacto | Descrição |
+|---------|-----------|
+| **Saúde Humana** | Agravamento de doenças respiratórias (asma, bronquite) e irritação ocular. |
+| **Ecossistemas Aquáticos** | Acidificação de lagos e rios, morte de peixes e liberação de metais tóxicos. |
+| **Vegetação** | Danos às folhas, redução da fotossíntese e enfraquecimento de florestas. |
+| **Patrimônio Histórico** | Corrosão de monumentos de mármore e calcário (Taj Mahal, Partenon, catedrais). |
+| **Estruturas Metálicas** | Corrosão acelerada de pontes, torres e tubulações. |
+| **Solo** | Acidificação do solo, prejuízos agrícolas e contaminação de lençóis freáticos. |
+
+Esses impactos são explorados no site por meio de cards descritivos, galeria comparativa e mapa interativo, proporcionando uma visão abrangente do problema.
+
+---
+
+## 🎓 Relevância para o Curso Técnico em Química
 
 O projeto integra conhecimentos de **química inorgânica** (reações de óxidos e ácidos), **química ambiental** (ciclos biogeoquímicos, poluição atmosférica) e **análise instrumental** (conceito de pH, monitoramento de efluentes). A construção do site também desenvolve competências em **tecnologia da informação aplicada à química**, preparando o aluno para comunicar informações científicas de forma acessível e visualmente atrativa.
+
+---
+
+## 🎯 Aplicações Práticas
+
+- **Educação e Divulgação Científica:** Uso do site como material didático interativo para aulas de química, biologia e geografia, facilitando a compreensão de conceitos abstratos como pH, reações químicas e poluição atmosférica.
+
+- **Conscientização Ambiental:** Ferramenta para campanhas de educação ambiental em escolas e comunidades, mostrando os efeitos visíveis da chuva ácida sobre monumentos, florestas e recursos hídricos.
+
+- **Formação Técnica em Química:** Demonstração prática de como conhecimentos de química inorgânica e ambiental podem ser aplicados na criação de soluções tecnológicas para comunicação científica.
+
+- **Monitoramento e Análise de Dados:** O mapa interativo e a escala de pH podem servir como referência para projetos de monitoramento ambiental, incentivando o uso de geotecnologias no estudo da qualidade do ar e da água.
+
+- **Desenvolvimento de Competências Digitais:** Integração de HTML, CSS e JavaScript com conteúdo químico, preparando o aluno para atuar em áreas que exigem habilidades de programação e comunicação técnica.
 
 ---
 
@@ -93,5 +125,6 @@ O projeto integra conhecimentos de **química inorgânica** (reações de óxido
 
 ### Dados Estatísticos e Ambientais
 - IBGE. *Indicadores de Desenvolvimento Sustentável*. Rio de Janeiro: IBGE, 2023.
+- OMS. *Air Quality Guidelines*. Genebra: Organização Mundial da Saúde, 2021.
 - OMS. *Air Quality Guidelines*. Genebra: Organização Mundial da Saúde, 2021.
 - ATKINS, P.; JONES, L. *Princípios de Química*. 5. ed. Porto Alegre: Bookman, 2012.
