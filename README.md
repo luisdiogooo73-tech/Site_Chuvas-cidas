@@ -94,8 +94,4 @@ O projeto integra conhecimentos de **química inorgânica** (reações de óxido
 ### Dados Estatísticos e Ambientais
 - IBGE. *Indicadores de Desenvolvimento Sustentável*. Rio de Janeiro: IBGE, 2023.
 - OMS. *Air Quality Guidelines*. Genebra: Organização Mundial da Saúde, 2021.
-- BAIRD, C.; CANN, M. *Química Ambiental*. 4. ed. Porto Alegre: Bookman, 2011.  
-- BRASIL. Ministério do Meio Ambiente. *Chuvas Ácidas*. Disponível em: https://antigo.mma.gov.br.  
-- US EPA. *What is Acid Rain?* United States Environmental Protection Agency, 2023.  
-- IBGE. *Atlas de Saneamento e Meio Ambiente*. 2020.  
 - ATKINS, P.; JONES, L. *Princípios de Química*. 5. ed. Porto Alegre: Bookman, 2012.
