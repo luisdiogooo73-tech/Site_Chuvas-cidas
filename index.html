@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chuvas Ácidas - Hotsite Educativo</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <nav class="navbar" aria-label="Navegação principal">
+        <a href="#" class="logo">🌧️ Chuva Ácida</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#intro">Introdução</a></li>
+            <li><a href="#impactos">Impactos</a></li>
+            <li><a href="#linhatempo">Histórico</a></li>
+            <li><a href="#infografico">Processo</a></li>
+            <li><a href="#mapa">Onde Ocorre</a></li>
+            <li><a href="#galeria">Antes/Depois</a></li>
+            <li><a href="#ph">Escala pH</a></li>
+            <li><a href="#quiz">Quiz</a></li>
+            <li><a href="#glossario">Glossário</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#reduzir">Reduzir</a></li>
+            <li><a href="#creditos">Créditos</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Abrir menu" role="button" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Chuvas Ácidas</h1>
+            <p>Entenda como a poluição do ar transforma a chuva em um agente corrosivo que ameaça ecossistemas, construções e a saúde humana.</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="intro" class="section">
+            <h2>O que é Chuva Ácida?</h2>
+            <div class="grid">
+                <div class="card animate"><h3>🌍 Definição</h3><p>Chuva ácida é a precipitação com pH menor que 5,6, causada pela presença de ácidos sulfúrico e nítrico formados a partir de óxidos de enxofre e nitrogênio.</p></div>
+                <div class="card animate"><h3>🏭 Causas</h3><p>Queima de combustíveis fósseis em indústrias, veículos e termelétricas; erupções vulcânicas e processos biológicos.</p></div>
+                <div class="card animate"><h3>⚠️ Consequências</h3><p>Acidificação de solos e lagos, danos à vegetação, corrosão de monumentos e problemas respiratórios.</p></div>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-item"><span class="stat-number" data-target="5.6">0</span><span class="stat-label">pH da chuva normal</span></div>
+                <div class="stat-item"><span class="stat-number" data-target="4.3">0</span><span class="stat-label">pH da chuva ácida</span></div>
+                <div class="stat-item"><span class="stat-number" data-target="60">0</span><span class="stat-label">% emissões SO₂ indústrias</span></div>
+                <div class="stat-item"><span class="stat-number" data-target="100">0</span><span class="stat-label">+ países afetados</span></div>
+            </div>
+        </section>
+
+        <section id="impactos" class="section section-alt">
+            <h2>Principais Impactos</h2>
+            <div class="impacts-grid">
+                <div class="impact-card animate"><span class="impact-icon">🫁</span><h3>Saúde Humana</h3><p>A inalação de partículas ácidas agrava doenças respiratórias.</p></div>
+                <div class="impact-card animate"><span class="impact-icon">🐟</span><h3>Ecossistemas Aquáticos</h3><p>Acidificação de lagos e rios mata peixes e libera metais tóxicos.</p></div>
+                <div class="impact-card animate"><span class="impact-icon">🌱</span><h3>Vegetação</h3><p>Danos às folhas, redução da fotossíntese e enfraquecimento das florestas.</p></div>
+                <div class="impact-card animate"><span class="impact-icon">🏛️</span><h3>Patrimônio Histórico</h3><p>Corrosão de monumentos de mármore e calcário.</p></div>
+                <div class="impact-card animate"><span class="impact-icon">🏗️</span><h3>Estruturas Metálicas</h3><p>Corrosão acelerada de pontes, torres e tubulações.</p></div>
+                <div class="impact-card animate"><span class="impact-icon">🌍</span><h3>Solo</h3><p>Acidificação do solo e contaminação de lençóis freáticos.</p></div>
+            </div>
+        </section>
+
+        <section id="linhatempo" class="section">
+            <h2>Histórico da Chuva Ácida</h2>
+            <div class="timeline">
+                <div class="timeline-item"><div class="timeline-dot">1</div><div class="timeline-content"><h3>1852 – Primeira Observação</h3><p>Robert Angus Smith cunha o termo "chuva ácida".</p></div></div>
+                <div class="timeline-item"><div class="timeline-dot">2</div><div class="timeline-content"><h3>1960 – Lagos Escandinavos</h3><p>Morte de peixes por acidificação de lagos.</p></div></div>
+                <div class="timeline-item"><div class="timeline-dot">3</div><div class="timeline-content"><h3>1970 – Reconhecimento Global</h3><p>ONU e estudos na América do Norte confirmam danos.</p></div></div>
+                <div class="timeline-item"><div class="timeline-dot">4</div><div class="timeline-content"><h3>1990 – Protocolos de Redução</h3><p>Metas de redução de emissões de SO₂.</p></div></div>
+                <div class="timeline-item"><div class="timeline-dot">5</div><div class="timeline-content"><h3>Atualidade – Monitoramento</h3><p>Sistemas de monitoramento contínuo.</p></div></div>
+            </div>
+        </section>
+
+        <section id="infografico" class="section section-alt">
+            <h2>Processo Químico Passo a Passo</h2>
+            <div class="infographic-container">
+                <div class="step-display" id="stepDisplay"></div>
+                <div class="progress-dots" id="progressDots"></div>
+                <div class="step-navigation">
+                    <button class="btn btn-outline" id="prevBtn" onclick="changeStep(-1)">← Anterior</button>
+                    <button class="btn" id="nextBtn" onclick="changeStep(1)">Próximo →</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="mapa" class="section">
+            <h2>Onde Ocorre</h2>
+            <div id="map"></div>
+            <p style="text-align:center; color:#555;">Clique nos marcadores para ver as regiões mais afetadas.</p>
+        </section>
+
+        <section id="galeria" class="section section-alt">
+            <h2>Antes e Depois: Monumentos Históricos</h2>
+            <p style="text-align:center; margin-bottom:2rem;">Arraste o controle para comparar o antes e o depois.</p>
+            <div class="gallery-grid">
+                <div class="monument-card">
+                    <div class="slider-container">
+                        <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?w=600&q=80" class="before-img" alt="Taj Mahal antes">
+                        <img src="https://cdn.getyourguide.com/img/tour/645cff0b0c936.jpeg/146.jpg" class="after-img" alt="Taj Mahal depois">
+                        <div class="slider-handle"></div>
+                    </div>
+                    <div class="caption"><strong>Taj Mahal (Índia)</strong> – Mármore amarelado e corroído.</div>
+                </div>
+                <div class="monument-card">
+                    <div class="slider-container">
+                        <img src="https://images.unsplash.com/photo-1555993539-1732b0258235?w=600&q=80" class="before-img" alt="Partenon antes">
+                        <img src="https://media.base44.com/images/public/6a8a33d31925c74aa79cf1d9/dc5fd37f7_generated_image.png" class="after-img" alt="Partenon depois">
+                        <div class="slider-handle"></div>
+                    </div>
+                    <div class="caption"><strong>Partenon (Grécia)</strong> – Colunas corroídas.</div>
+                </div>
+                <div class="monument-card">
+                    <div class="slider-container">
+                        <img src="https://images.unsplash.com/photo-1562400236-e0bd593eabba?fm=jpg&q=80&w=1600&auto=format&fit=crop" class="before-img" alt="Catedral antes">
+                        <img src="https://media.base44.com/images/public/6a8a33d31925c74aa79cf1d9/f1d1a7532_generated_image.png" class="after-img" alt="Catedral depois">
+                        <div class="slider-handle"></div>
+                    </div>
+                    <div class="caption"><strong>Catedral de Colônia (Alemanha)</strong> – Pedra desgastada.</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="ph" class="section">
+            <h2>Escala de pH</h2>
+            <div class="ph-scale-container">
+                <div class="ph-bar" id="phBar"></div>
+                <div class="ph-detail" id="phDetail">Passe o mouse sobre a barra para ver exemplos.</div>
+            </div>
+        </section>
+
+        <section id="quiz" class="section section-alt">
+            <h2>Quiz Interativo</h2>
+            <div class="quiz-progress"><div class="quiz-progress-bar" id="quizProgressBar"></div></div>
+            <div class="quiz-container" id="quizContainer"></div>
+            <div style="text-align:center;">
+                <button class="btn" id="submitQuiz" onclick="checkQuiz()">Ver Resultado</button>
+                <button class="btn btn-refazer" id="refazerBtn" onclick="refazerQuiz()" style="display:none; background: var(--accent-orange);">Refazer Quiz</button>
+            </div>
+            <div class="result-box" id="resultBox"></div>
+        </section>
+
+        <section id="glossario" class="section">
+            <h2>Glossário</h2>
+            <div class="glossary-grid">
+                <div class="glossary-item"><h4>pH</h4><p>Escala que mede acidez ou basicidade.</p></div>
+                <div class="glossary-item"><h4>SO₂</h4><p>Dióxido de enxofre, principal causador da chuva ácida.</p></div>
+                <div class="glossary-item"><h4>NOₓ</h4><p>Óxidos de nitrogênio, produzidos em motores e caldeiras.</p></div>
+                <div class="glossary-item"><h4>Deposição seca</h4><p>Partículas ácidas depositadas sem chuva.</p></div>
+                <div class="glossary-item"><h4>Acidificação</h4><p>Diminuição do pH de solos e águas.</p></div>
+                <div class="glossary-item"><h4>Calcário</h4><p>Rocha vulnerável à corrosão ácida.</p></div>
+            </div>
+        </section>
+
+        <section id="faq" class="section section-alt">
+            <h2>Perguntas Frequentes</h2>
+            <div class="faq-list">
+                <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)" aria-expanded="false"><span>A chuva ácida é perigosa para humanos?</span><span class="toggle-icon">+</span></div><div class="faq-answer"><p>Não causa queimaduras, mas as partículas poluentes podem agravar problemas respiratórios.</p></div></div>
+                <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)" aria-expanded="false"><span>Como afeta os lagos?</span><span class="toggle-icon">+</span></div><div class="faq-answer"><p>Reduz o pH da água, matando peixes e liberando metais tóxicos.</p></div></div>
+                <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)" aria-expanded="false"><span>Existem leis de controle?</span><span class="toggle-icon">+</span></div><div class="faq-answer"><p>Sim, protocolos internacionais como o de Helsinque.</p></div></div>
+                <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)" aria-expanded="false"><span>O que posso fazer?</span><span class="toggle-icon">+</span></div><div class="faq-answer"><p>Economizar energia, usar transporte público e apoiar energias renováveis.</p></div></div>
+            </div>
+        </section>
+
+        <section id="reduzir" class="section">
+            <h2>Como Podemos Reduzir?</h2>
+            <div class="tips-grid">
+                <div class="tip-card"><div class="tip-icon">🏭</div><h4>Filtros Industriais</h4><p>Instalar filtros nas chaminés.</p></div>
+                <div class="tip-card"><div class="tip-icon">🚗</div><h4>Transporte Limpo</h4><p>Usar transporte público e bicicletas.</p></div>
+                <div class="tip-card"><div class="tip-icon">⚡</div><h4>Energias Renováveis</h4><p>Substituir termelétricas por fontes limpas.</p></div>
+                <div class="tip-card"><div class="tip-icon">🌳</div><h4>Reflorestamento</h4><p>Plantar árvores para absorver poluentes.</p></div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="creditos">
+        <h3 style="color: var(--accent-sulfur);">Equipe</h3>
+        <div class="team-grid">
+            <div class="team-member"><h4>Diogo</h4><span>Pesquisa e Conteúdo</span></div>
+            <div class="team-member"><h4>Davi</h4><span>Design e Mapa</span></div>
+            <div class="team-member"><h4>Nicolas</h4><span>Quiz e Revisão</span></div>
+        </div>
+        <div class="school-ref"><p><strong>Escola:</strong> Escola Estadual Governador Milton Campos</p></div>
+        <div class="references">
+            <p><strong>Referências:</strong></p>
+            <ul>
+                <li>BRASIL. Ministério do Meio Ambiente e Mudança do Clima. <em>Chuvas Ácidas</em>. Disponível em: https://www.gov.br/mma/pt-br/assuntos/qualidade-ambiental/ar-e-atmosfera. Acesso em: 2025.</li>
+                <li>US EPA. <em>What is Acid Rain?</em> Disponível em: https://www.epa.gov/acidrain. Acesso em: 2025.</li>
+                <li>BAIRD, C.; CANN, M. <em>Química Ambiental</em>. 5. ed. Porto Alegre: Bookman, 2019.</li>
+                <li>ATKINS, P.; JONES, L. <em>Princípios de Química</em>. 7. ed. Porto Alegre: Bookman, 2018.</li>
+                <li>IBGE. <em>Indicadores de Desenvolvimento Sustentável</em>. Rio de Janeiro: IBGE, 2023.</li>
+                <li>OMS. <em>Air Quality Guidelines</em>. Genebra: Organização Mundial da Saúde, 2021.</li>
+            </ul>
+        </div>
+        <div class="image-credits"><p>Imagens: Unsplash, GetYourGuide, Base44.</p></div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0, behavior:'smooth'})" aria-label="Voltar ao topo">↑</button>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="assets/js/map.js"></script>
+    <script src="assets/js/quiz.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
