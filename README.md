@@ -4,17 +4,33 @@ Chuvas Ácidas, fenômeno atmosférico causado pela emissão de óxidos de enxof
 
 > **Curso:** Técnico em Química  
 > **Professor:** Mizael Souto Gomes  
-> **Turma / Sala:** [Número da Sala]  
+> **Turma / Sala:** 106 
 > **Integrantes:**  
-> - Diogo [Sobrenome]  
+> - Diogo Luiz Barbosa
 > - Davi [Sobrenome]  
 > - Nicolas [Sobrenome]  
 
 ---
 
+## 📑 Sumário
+
+1. [Tema do Trabalho](#-tema-do-trabalho)
+2. [Tecnologias Utilizadas](#-tecnologias-utilizadas)
+3. [Sobre o Projeto](#-sobre-o-projeto)
+   - [Contextualização](#contextualização)
+   - [Objetivos do Site](#objetivos-do-site)
+   - [Relevância para a Formação Técnica](#relevância-para-a-formação-técnica)
+4. [Aplicações Práticas](#-aplicações-práticas)
+5. [Principais Impactos Abordados](#-principais-impactos-abordados)
+6. [Estrutura do Site](#-estrutura-do-site)
+7. [Links do Projeto](#-links-do-projeto)
+8. [Referências](#-referências)
+
+---
+
 ## 🧪 Tema do Trabalho
 
-Chuvas Ácidas: uma abordagem química, ambiental e tecnológica.
+**Chuvas Ácidas:** uma abordagem química, ambiental e tecnológica.
 
 ---
 
@@ -31,25 +47,61 @@ Chuvas Ácidas: uma abordagem química, ambiental e tecnológica.
 
 ## 📌 Sobre o Projeto
 
-Este projeto aborda a aplicação prática da **Química Ambiental** no estudo das chuvas ácidas, explorando a integração entre **química inorgânica, análise instrumental e tecnologia da informação** para a criação de um hotsite educacional interativo.
+### Contextualização
 
-A chuva ácida é um fenômeno atmosférico resultante da presença de óxidos ácidos na atmosfera, principalmente o **dióxido de enxofre (SO₂)** e os **óxidos de nitrogênio (NOₓ)**. Esses gases, emitidos por indústrias, veículos e termelétricas, reagem com o vapor d'água presente no ar e formam ácidos fortes:
+A chuva ácida é um dos principais problemas ambientais da atualidade, resultante da emissão descontrolada de poluentes atmosféricos, especialmente o **dióxido de enxofre (SO₂)** e os **óxidos de nitrogênio (NOₓ)**. Esses gases são liberados principalmente por:
 
-- **SO₃ + H₂O → H₂SO₄** (ácido sulfúrico)  
-- **2NO₂ + H₂O → HNO₃ + HNO₂** (ácido nítrico e nitroso)
+- **Indústrias** – queima de carvão e óleo combustível em caldeiras e fornos.
+- **Veículos automotores** – motores a combustão interna.
+- **Usinas termelétricas** – geração de energia a partir de combustíveis fósseis.
+- **Processos naturais** – erupções vulcânicas e decomposição orgânica.
 
-Esses ácidos dissolvem-se nas gotículas de chuva, diminuindo o pH da precipitação para valores abaixo de 5,6 – condição que caracteriza a chuva ácida.
+Na atmosfera, o SO₂ é oxidado a **trióxido de enxofre (SO₃)**, que reage com o vapor d'água formando **ácido sulfúrico (H₂SO₄)**. De forma análoga, os NOₓ reagem com a água produzindo **ácido nítrico (HNO₃)** e **ácido nitroso (HNO₂)**:
+
+- **SO₃ + H₂O → H₂SO₄**
+- **2NO₂ + H₂O → HNO₃ + HNO₂**
+
+Esses ácidos dissolvem-se nas nuvens e precipitam com a chuva, neve ou neblina, reduzindo o pH da água para valores inferiores a **5,6**, o que caracteriza a chuva ácida. A chuva considerada normal possui pH em torno de 5,6 devido à presença natural de CO₂ atmosférico.
 
 ---
 
-## 🎯 Objetivos do Site
+### Objetivos do Site
 
-- Explicar o mecanismo químico da formação da chuva ácida.
-- Demonstrar os impactos ambientais, patrimoniais e à saúde humana.
-- Apresentar dados geográficos das áreas mais afetadas.
+- Explicar de forma didática o processo químico de formação da chuva ácida.
+- Apresentar os principais impactos ambientais, patrimoniais e à saúde humana.
+- Mostrar as regiões do mundo mais afetadas pelo fenômeno.
 - Conscientizar sobre medidas de mitigação e prevenção.
-- Utilizar recursos interativos (quiz, infográfico animado, mapa, escala de pH) para facilitar o aprendizado de conceitos químicos.
-- Desenvolver competências de comunicação científica e programação web aplicada à química.
+- Utilizar recursos interativos (quiz, infográfico animado, mapa, escala de pH) para facilitar a aprendizagem de conceitos químicos.
+- Integrar conhecimentos de química com tecnologia da informação, demonstrando como a programação web pode ser usada para divulgação científica.
+
+---
+
+### Relevância para a Formação Técnica
+
+O projeto integra conhecimentos de **química inorgânica** (reações de óxidos e ácidos), **química ambiental** (ciclos biogeoquímicos, poluição atmosférica) e **análise instrumental** (conceito de pH, monitoramento de efluentes). A construção do site também desenvolve competências em **tecnologia da informação aplicada à química**, preparando o aluno para comunicar informações científicas de forma acessível e visualmente atrativa.
+
+Em termos disciplinares, o trabalho abrange:
+
+- **Química Inorgânica** – estudo das reações de óxidos e ácidos, fundamentais para compreender a formação da chuva ácida.
+- **Química Ambiental** – análise de poluentes atmosféricos, ciclos biogeoquímicos e impactos ecológicos.
+- **Análise Instrumental** – compreensão do conceito de pH e sua medição em soluções e corpos d'água.
+- **Tecnologia da Informação Aplicada** – desenvolvimento de um site responsivo e interativo, unindo conteúdo técnico e ferramentas digitais.
+
+A experiência de construção do site permitiu aos integrantes aplicar na prática os conhecimentos adquiridos em sala, além de desenvolver habilidades de **comunicação científica**, **programação front-end** e **trabalho em equipe**.
+
+---
+
+## 🎯 Aplicações Práticas
+
+- **Educação e Divulgação Científica:** Uso do site como material didático interativo para aulas de química, biologia e geografia, facilitando a compreensão de conceitos abstratos como pH, reações químicas e poluição atmosférica.
+
+- **Conscientização Ambiental:** Ferramenta para campanhas de educação ambiental em escolas e comunidades, mostrando os efeitos visíveis da chuva ácida sobre monumentos, florestas e recursos hídricos.
+
+- **Formação Técnica em Química:** Demonstração prática de como conhecimentos de química inorgânica e ambiental podem ser aplicados na criação de soluções tecnológicas para comunicação científica.
+
+- **Monitoramento e Análise de Dados:** O mapa interativo e a escala de pH podem servir como referência para projetos de monitoramento ambiental, incentivando o uso de geotecnologias no estudo da qualidade do ar e da água.
+
+- **Desenvolvimento de Competências Digitais:** Integração de HTML, CSS e JavaScript com conteúdo químico, preparando o aluno para atuar em áreas que exigem habilidades de programação e comunicação técnica.
 
 ---
 
@@ -65,26 +117,6 @@ Esses ácidos dissolvem-se nas gotículas de chuva, diminuindo o pH da precipita
 | **Solo** | Acidificação do solo, prejuízos agrícolas e contaminação de lençóis freáticos. |
 
 Esses impactos são explorados no site por meio de cards descritivos, galeria comparativa e mapa interativo, proporcionando uma visão abrangente do problema.
-
----
-
-## 🎓 Relevância para o Curso Técnico em Química
-
-O projeto integra conhecimentos de **química inorgânica** (reações de óxidos e ácidos), **química ambiental** (ciclos biogeoquímicos, poluição atmosférica) e **análise instrumental** (conceito de pH, monitoramento de efluentes). A construção do site também desenvolve competências em **tecnologia da informação aplicada à química**, preparando o aluno para comunicar informações científicas de forma acessível e visualmente atrativa.
-
----
-
-## 🎯 Aplicações Práticas
-
-- **Educação e Divulgação Científica:** Uso do site como material didático interativo para aulas de química, biologia e geografia, facilitando a compreensão de conceitos abstratos como pH, reações químicas e poluição atmosférica.
-
-- **Conscientização Ambiental:** Ferramenta para campanhas de educação ambiental em escolas e comunidades, mostrando os efeitos visíveis da chuva ácida sobre monumentos, florestas e recursos hídricos.
-
-- **Formação Técnica em Química:** Demonstração prática de como conhecimentos de química inorgânica e ambiental podem ser aplicados na criação de soluções tecnológicas para comunicação científica.
-
-- **Monitoramento e Análise de Dados:** O mapa interativo e a escala de pH podem servir como referência para projetos de monitoramento ambiental, incentivando o uso de geotecnologias no estudo da qualidade do ar e da água.
-
-- **Desenvolvimento de Competências Digitais:** Integração de HTML, CSS e JavaScript com conteúdo químico, preparando o aluno para atuar em áreas que exigem habilidades de programação e comunicação técnica.
 
 ---
 
@@ -126,5 +158,3 @@ O projeto integra conhecimentos de **química inorgânica** (reações de óxido
 ### Dados Estatísticos e Ambientais
 - IBGE. *Indicadores de Desenvolvimento Sustentável*. Rio de Janeiro: IBGE, 2023.
 - OMS. *Air Quality Guidelines*. Genebra: Organização Mundial da Saúde, 2021.
-- OMS. *Air Quality Guidelines*. Genebra: Organização Mundial da Saúde, 2021.
-- ATKINS, P.; JONES, L. *Princípios de Química*. 5. ed. Porto Alegre: Bookman, 2012.
