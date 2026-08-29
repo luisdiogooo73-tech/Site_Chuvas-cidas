@@ -78,7 +78,7 @@ Esses ácidos dissolvem-se nas nuvens e precipitam com a chuva, neve ou neblina,
 
 ### Relevância para a Formação Técnica
 
-O projeto integra conhecimentos de **química inorgânica** (reações de óxidos e ácidos), **química ambiental** (ciclos biogeoquímicos, poluição atmosférica) e **análise instrumental** (conceito de pH, monitoramento de efluentes). A construção do site também desenvolve competências em **tecnologia da informação aplicada à química**, preparando o aluno para comunicar informações científicas de forma acessível e visualmente atrativa.
+O projeto integra conhecimentos de **química inorgânica** (reações de óxidos e ácidos), **química ambiental** (ciclos biogeoquímicos, poluição atmosférica) e **análise instrumental** (conceito de pH, monitoramento de efluentes). A construção do site também desenvolve competências em **tecnologia da informação aplicada à química**, preparando a equipe para comunicar informações científicas de forma acessível e visualmente atrativa.
 
 Em termos disciplinares, o trabalho abrange:
 
@@ -101,7 +101,7 @@ A experiência de construção do site permitiu aos integrantes aplicar na prát
 
 - **Monitoramento e Análise de Dados:** O mapa interativo e a escala de pH podem servir como referência para projetos de monitoramento ambiental, incentivando o uso de geotecnologias no estudo da qualidade do ar e da água.
 
-- **Desenvolvimento de Competências Digitais:** Integração de HTML, CSS e JavaScript com conteúdo químico, preparando o aluno para atuar em áreas que exigem habilidades de programação e comunicação técnica.
+- **Desenvolvimento de Competências Digitais:** Integração de HTML, CSS e JavaScript com conteúdo químico, preparando a equipe para atuar em áreas que exigem habilidades de programação e comunicação técnica.
 
 ---
 
