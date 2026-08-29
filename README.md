@@ -12,7 +12,7 @@ Chuvas Ácidas, fenômeno atmosférico causado pela emissão de óxidos de enxof
 
 ---
 
-## 📑 Sumário
+## 📑 Navegação
 
 1. [Tema do Trabalho](#-tema-do-trabalho)
 2. [Tecnologias Utilizadas](#-tecnologias-utilizadas)
