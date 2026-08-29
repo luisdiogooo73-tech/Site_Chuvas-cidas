@@ -140,7 +140,7 @@ Esses impactos são explorados no site por meio de cards descritivos, galeria co
 ## 🌐 Links do Projeto
 
 - **Repositório:** `https://github.com/luisdiogooo73-tech/Chuvas-Acidas-Hotsite`
-- **Acesso online (GitHub Pages):** `https://luisdiogooo73-tech.github.io/chuvas-acidas-hotsite/`
+- **Acesso online (GitHub Pages):** `https://luisdiogooo73-tech.github.io/Chuvas-Acidas-Hotsite/`
 
 ---
 
