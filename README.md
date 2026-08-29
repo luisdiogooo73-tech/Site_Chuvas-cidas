@@ -3,7 +3,8 @@
 
 > **Curso:** Técnico em Química  
 > **Professor:** Mizael Souto Gomes  
-> **Turma / Sala:** 106 
+> **Turma / Sala:** 106
+> 
 > **Integrantes:**  
 > - Diogo Luiz Barbosa
 > - Davi Marques Gomes Rosa
