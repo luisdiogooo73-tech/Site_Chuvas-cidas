@@ -1,43 +1,90 @@
 # Site_Chuvas-cidas
 Chuvas Ácidas, fenômeno atmosférico causado pela emissão de óxidos de enxofre e nitrogênio. A chuva ácida acidifica solos e rios, corrói monumentos históricos, destrói florestas e afeta a saúde humana, representando grave ameaça ambiental global.
-# Chuvas Ácidas - Hotsite Educativo
+# Chuvas Ácidas – Hotsite Educacional
 
-> **Curso:** Cultura Digital e IA  
+> **Curso:** Técnico em Química  
 > **Professor:** Mizael Souto Gomes  
-> **Turma / Sala:** [Número da Sala]  
+> **Turma / Sala:** 106  
 > **Integrantes:**  
-> - Diogo [Sobrenome]  
+> - Diogo Luiz Barbosa
 > - Davi [Sobrenome]  
-> - Nicolas [Sobrenome]  
+> - Nicolas [Sobrenome]
+
+---
+
+## 🧪 Tema do Trabalho
+
+Chuvas Ácidas: uma abordagem química, ambiental e tecnológica.
 
 ---
 
 ## 🚀 Tecnologias Utilizadas
 
-- HTML5
-- CSS3
-- JavaScript (ES6+)
-- Leaflet.js (mapas interativos)
-- Google Fonts (Poppins e Inter)
+- **HTML5** – Estrutura semântica do site.
+- **CSS3** – Estilização responsiva, animações e design adaptativo.
+- **JavaScript (ES6+)** – Interatividade, lógica do quiz, sliders e infográfico dinâmico.
+- **Leaflet.js** – Mapa interativo com marcadores das regiões afetadas.
+- **Google Fonts** – Tipografia (Poppins e Inter).
+- **GitHub Pages** – Hospedagem e publicação do site.
+
+---
 
 ## 📖 Sobre o Projeto
 
-Este projeto consiste em um hotsite educacional sobre **Chuvas Ácidas**, abordando suas causas, reações químicas, impactos ambientais e patrimoniais. O site inclui mapa interativo com regiões afetadas, quiz educativo com feedback, galeria comparativa de monumentos históricos (antes/depois), infográfico animado do processo químico, escala de pH interativa, linha do tempo histórica e FAQ.
+### Contextualização Química
 
-**Objetivos:**
-- Conscientizar sobre os impactos ambientais da chuva ácida
-- Explicar o processo químico de forma didática e interativa
-- Utilizar tecnologias web para fins educacionais
+A chuva ácida é um fenômeno atmosférico resultante da presença de óxidos ácidos na atmosfera, principalmente o **dióxido de enxofre (SO₂)** e os **óxidos de nitrogênio (NOₓ)**. Esses gases, emitidos por indústrias, veículos e termelétricas, reagem com o vapor d'água presente no ar e formam ácidos fortes:
 
-**Relevância para a formação técnica:**  
-O projeto integra conhecimentos de desenvolvimento web front-end com responsabilidade ambiental, demonstrando como a tecnologia pode ser usada para disseminar informação científica de qualidade.
+- **SO₃ + H₂O → H₂SO₄** (ácido sulfúrico)  
+- **2NO₂ + H₂O → HNO₃ + HNO₂** (ácido nítrico e nitroso)
+
+Esses ácidos dissolvem-se nas gotículas de chuva, diminuindo o pH da precipitação para valores abaixo de 5,6 – condição que caracteriza a chuva ácida.
+
+### Objetivos do Site
+
+O hotsite foi desenvolvido como ferramenta educacional para:
+
+- Explicar o mecanismo químico da formação da chuva ácida.
+- Demonstrar os impactos ambientais, patrimoniais e à saúde humana.
+- Apresentar dados geográficos das áreas mais afetadas.
+- Conscientizar sobre medidas de mitigação e prevenção.
+- Utilizar recursos interativos (quiz, infográfico animado, mapa, escala de pH) para facilitar o aprendizado de conceitos químicos.
+
+### Relevância para o Curso Técnico em Química
+
+O projeto integra conhecimentos de **química inorgânica** (reações de óxidos e ácidos), **química ambiental** (ciclos biogeoquímicos, poluição atmosférica) e **análise instrumental** (conceito de pH, monitoramento de efluentes). A construção do site também desenvolve competências em **tecnologia da informação aplicada à química**, preparando o aluno para comunicar informações científicas de forma acessível e visualmente atrativa.
+
+---
+
+## 🗂️ Estrutura do Site
+
+| Seção | Descrição |
+|-------|-----------|
+| Introdução | Definição, causas e consequências da chuva ácida. |
+| Impactos | Detalhamento dos efeitos na saúde, ecossistemas, solo e patrimônio. |
+| Linha do Tempo | Histórico das descobertas e medidas de controle. |
+| Infográfico Animado | Processo químico passo a passo, da emissão à deposição. |
+| Mapa Interativo | Regiões com maior incidência de chuva ácida. |
+| Galeria Antes/Depois | Slider comparativo de monumentos danificados. |
+| Escala de pH | Comparação visual entre substâncias comuns e chuva ácida. |
+| Quiz | 8 perguntas com feedback imediato e pontuação final. |
+| Glossário | Definições de termos químicos e ambientais. |
+| FAQ | Perguntas frequentes sobre o fenômeno. |
+| Como Reduzir | Medidas de mitigação e boas práticas. |
+
+---
 
 ## 🌐 Links do Projeto
 
 - **Repositório:** `https://github.com/[seu-usuario]/chuvas-acidas-hotsite`
 - **Acesso online (GitHub Pages):** `https://[seu-usuario].github.io/chuvas-acidas-hotsite/`
 
-## 🌐 Links do Projeto
+---
 
-- **Repositório:** `https://github.com/[seu-usuario]/chuvas-acidas-hotsite`
-- **Acesso online (GitHub Pages):** `https://[seu-usuario].github.io/chuvas-acidas-hotsite/`
+## 📚 Referências
+
+- BAIRD, C.; CANN, M. *Química Ambiental*. 4. ed. Porto Alegre: Bookman, 2011.  
+- BRASIL. Ministério do Meio Ambiente. *Chuvas Ácidas*. Disponível em: https://antigo.mma.gov.br.  
+- US EPA. *What is Acid Rain?* United States Environmental Protection Agency, 2023.  
+- IBGE. *Atlas de Saneamento e Meio Ambiente*. 2020.  
+- ATKINS, P.; JONES, L. *Princípios de Química*. 5. ed. Porto Alegre: Bookman, 2012.
