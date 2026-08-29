@@ -6,8 +6,8 @@
 > **Turma / Sala:** 106 
 > **Integrantes:**  
 > - Diogo Luiz Barbosa
-> - Davi [Sobrenome]  
-> - Nicolas [Sobrenome]  
+> - Davi Marques Gomes Rosa
+> - Nicolas Pimentel dos Santos
 
 ---
 
@@ -151,7 +151,7 @@ Esses impactos são explorados no site por meio de cards descritivos, galeria co
 - ATKINS, P.; JONES, L. *Princípios de Química*. 7. ed. Porto Alegre: Bookman, 2018.
 
 ### Sites Institucionais
-- BRASIL. Ministério do Meio Ambiente e Mudança do Clima. *Chuvas Ácidas*. Disponível em: https://www.gov.br/mma/pt-br/assuntos/qualidade-ambiental/ar-e-atmosfera. Acesso em: 2025.
+- Britannica. *Acid Rain*. Encyclopaedia Britannica. Disponível em: https://www.britannica.com/science/acid-rain. Acesso em: 2025.
 - US EPA. *What is Acid Rain?* United States Environmental Protection Agency. Disponível em: https://www.epa.gov/acidrain. Acesso em: 2025.
 
 ### Dados Estatísticos e Ambientais
