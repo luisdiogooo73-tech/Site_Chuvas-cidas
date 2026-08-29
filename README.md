@@ -152,6 +152,7 @@ Esses impactos são explorados no site por meio de cards descritivos, galeria co
 
 ### Sites Institucionais
 - Britannica. *Acid Rain*. Encyclopaedia Britannica. Disponível em: https://www.britannica.com/science/acid-rain. Acesso em: 2025.
+- OMS. *Ambient (outdoor) air quality and health*. Organização Mundial da Saúde. Disponível em: https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health. Acesso em: 2025.
 - US EPA. *What is Acid Rain?* United States Environmental Protection Agency. Disponível em: https://www.epa.gov/acidrain. Acesso em: 2025.
 
 ### Dados Estatísticos e Ambientais
